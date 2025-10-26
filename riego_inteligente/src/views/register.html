@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrarse</title>
+  <style>
+    body {
+      background-color: #4CAF50;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    input, button {
+      margin: 8px;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+    }
+    button {
+      background: white;
+      color: #4CAF50;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e8f5e9;
+    }
+  </style>
+</head>
+<body>
+  <h2>Registrarse</h2>
+  <input type="email" placeholder="Correo" required>
+  <input type="password" placeholder="Contraseña" required>
+  <button onclick="location.href='/login'">Registrarse</button>
+  <button onclick="location.href='/'">Volver</button>
+</body>
+</html>
